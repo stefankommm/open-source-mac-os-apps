@@ -4827,6 +4827,24 @@
     },
     {
       "categories" : [
+        "productivity",
+        "utilities"
+      ],
+      "icon_url" : "",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/stefankommm/dayslats",
+      "screenshots" : [
+        "https://raw.githubusercontent.com/stefankommm/dayslats/main/docs/widget-desktop.png",
+        "https://raw.githubusercontent.com/stefankommm/dayslats/main/docs/window-light.png"
+      ],
+      "short_description" : "Countdown widgets for the desktop that show the days left to each deadline and how much of the wait is already over.",
+      "title" : "Dayslats"
+    },
+    {
+      "categories" : [
         "finder",
         "productivity"
       ],
